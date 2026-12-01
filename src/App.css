@@ -1,0 +1,78 @@
+.app-layout {
+  display: flex;
+  min-height: 100vh;
+  width: 100%;
+
+}
+
+.main-content {
+  flex: 1;
+  min-width: 0;
+  padding: 24px;
+}
+
+.app-status {
+  padding: 60px 16px;
+  text-align: center;
+  color: #6b7280;
+  font-weight: 600;
+}
+
+.dashboard,
+.customers-page,
+.settings-page,
+.customer-detail {
+  max-width: 100%;
+}
+
+.sidebar-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(17, 24, 39, 0.45);
+  z-index: 40;
+}
+
+.mobile-topbar {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .main-content {
+    padding: 16px;
+    padding-top: 72px;
+  }
+
+  .mobile-topbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 56px;
+    z-index: 30;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 0 12px;
+    background-color: #ffffff;
+    border-bottom: 1px solid #e5e7eb;
+    user-select: none;
+  }
+
+  .mobile-menu-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    background-color: #f9fafb;
+    color: #374151;
+    cursor: pointer;
+  }
+
+  .mobile-brand {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #111827;
+  }
+}
